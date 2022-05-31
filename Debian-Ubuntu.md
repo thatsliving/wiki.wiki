@@ -3,11 +3,11 @@
 ```
 apt update -y && apt upgrade -y
 ```
-добавим нового пользователя
+Добавим нового пользователя
 ```
 adduser debian
 ```
-отнесем его к группе sudo
+Добавим его к группе sudo
 ```
 usermod -a -G sudo debian
 ```
