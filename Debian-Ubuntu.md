@@ -26,8 +26,27 @@ sudo certbot renew --dry-run
 ```
 
 
-
-### Изменить владельца директорий
+ 
+### Изменить владельца директорий и права
 ```
 sudo chown -Rv www-data:www-data /var/www/
+```
+
+```
+sudo chown -R $USER:$USER /var/www/
+```
+
+```
+sudo find . -type f -exec chmod 644 {} +
+```
+```
+sudo find . -type d -exec chmod 755 {} +
+```
+
+
+Ex
+```
+sudo find . -type d -exec chmod 754 {} \;
+sudo find . -type f -exec chmod 644 {} \;
+sudo chmod 400 wp-config.php
 ```
