@@ -1,7 +1,7 @@
 ## Добавление пользователя
 Обновим репозитории и пакеты ОС
 ```
-apt update -y && apt upgrade -y
+sudo apt update -y && sudo apt upgrade -y
 ```
 Добавим нового пользователя
 ```
