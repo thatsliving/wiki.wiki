@@ -11,3 +11,5 @@ adduser debian
 ```
 usermod -a -G sudo debian
 ```
+
+## Настройки SSH
